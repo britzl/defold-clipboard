@@ -8,3 +8,5 @@ build
 builtins
 .internal
 .clang_complete
+/.editor_settings
+log.txt
